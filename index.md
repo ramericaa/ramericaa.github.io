@@ -43,3 +43,8 @@ Some of the tools I am currently developing experience with include `Python`, `P
 ## Contact
 
 View my work on [GitHub](https://ramericaa.github.io/)
+
+
+## Projects
+
+- [How I Built My GitHub E-Portfolio](./portfolio-guide/)
