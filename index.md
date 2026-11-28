@@ -48,3 +48,4 @@ View my work on [GitHub](https://ramericaa.github.io/)
 ## Projects
 
 - [How I Built My GitHub E-Portfolio](./portfolio-guide/)
+- [OM 620 – Python Data Analysis and Inventory Optimization](./assignments/)
